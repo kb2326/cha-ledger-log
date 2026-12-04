@@ -416,8 +416,8 @@
    ]
   }
  },
- "days_locked": 36,
- "days_no_outcome": 25,
+ "days_locked": 42,
+ "days_no_outcome": 32,
  "days_scored": 10,
  "days_voided": 0,
  "forecasters": [
@@ -731,7 +731,7 @@
    "target": "soreness"
   }
  ],
- "generated_at": "2026-11-27T00:31:38.273321Z",
+ "generated_at": "2026-12-04T00:32:27.642999Z",
  "primary": {
   "forecaster": "gemini:gemini-3.5-flash-lite",
   "n": 10,
